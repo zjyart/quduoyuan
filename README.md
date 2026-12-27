@@ -6,9 +6,11 @@
 
 输入里程就能估算油费。连接地图后，可以比较驾车路线，或用一笔预算、一段时间看看大概能到哪里。
 
-[下载 Mac 预览版](https://github.com/zjyart/quduoyuan/releases/tag/mac-v2.3.31-preview.1) · [开始使用](docs/getting-started.md) · [连接高德地图](docs/amap-setup.md) · [反馈问题](SUPPORT.md)
+[下载 Mac 预览版](https://github.com/zjyart/quduoyuan/releases/tag/mac-v2.3.36-preview.1) · [开始使用](docs/getting-started.md) · [连接高德地图](docs/amap-setup.md) · [反馈问题](SUPPORT.md)
 
-Mac 2.3.31 预览版使用临时签名，尚未完成 Apple 公证，macOS 可能阻止打开。iPhone TestFlight 尚未开放。
+Mac 2.3.36 预览版使用临时签名，尚未完成 Apple 公证，macOS 可能阻止打开。iPhone TestFlight 尚未开放。
+
+Mac 预览版默认开启[匿名使用统计](docs/privacy.md)。在「设置 → 使用统计」里，关闭「共享匿名使用统计」即可停止后续上报。统计不包含行程、定位和地图凭证。
 
 ![去多远 App 首页和春日花路插画，显示开始行程、按油费或时间探索入口](assets/intro/graphic/20-welcome.png)
 

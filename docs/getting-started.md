@@ -2,9 +2,11 @@
 
 ## Mac
 
-从[Mac 预览版发行页](https://github.com/zjyart/quduoyuan/releases/tag/mac-v2.3.31-preview.1)查看系统与芯片要求，下载 `.dmg` 和同名 `.sha256.txt`。预览版使用临时签名，尚未完成 Apple 公证，macOS 可能阻止打开。
+从[Mac 预览版发行页](https://github.com/zjyart/quduoyuan/releases/tag/mac-v2.3.36-preview.1)查看系统与芯片要求，下载 `.dmg` 和同名 `.sha256.txt`。预览版使用临时签名，尚未完成 Apple 公证，macOS 可能阻止打开。
 
 两个文件下载到同一目录后，可在终端切换到该目录，按发行页给出的命令检查 SHA-256。校验通过且 macOS 允许打开后，将磁盘映像里的「去多远」拖到「应用程序」，再从那里打开。遇到校验失败或系统拦截时，可以[反馈问题](../SUPPORT.md)。
+
+首次打开 2.3.36 时，如果没有保存过选择，匿名使用统计默认开启。在「设置 → 使用统计」里，关闭「共享匿名使用统计」即可停止后续上报。你的选择会保存在本机，关闭后仍可正常使用。详见[隐私说明](privacy.md)。
 
 ## iPhone
 
